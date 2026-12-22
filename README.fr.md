@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Identifiant`
 
 Types et utilitaires d’identification intégrés à GSEVS. La bibliothèque GsId autonome reste un projet séparé.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Identifiant`
 
 GSEVS identifier types and utilities. The standalone GsId library remains a separate project.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
